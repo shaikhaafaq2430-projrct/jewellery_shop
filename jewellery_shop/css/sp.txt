@@ -1,0 +1,19 @@
+1. core java
+	. oop concept
+	. understanding method and objects
+	.package
+	. interface and classes
+	. exception
+	. collection
+	
+2. Basic SQL
+	. select , update , delete , insert
+	. what is a table , primary key , foreign key
+	. basic joins
+	
+Recommended learning path
+
+step 1: learn core java
+step 2: learn basic sql
+step 3: start learning spring boot
+	 4: Learning spring data JPA
